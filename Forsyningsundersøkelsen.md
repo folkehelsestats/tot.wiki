@@ -14,7 +14,7 @@ Undersøkelsen kartlegger forsyningskilder til sigaretter, snus og e-sigaretter 
 * Første nikotinprodukt som ble brukt
 * Ved forsøk på å slutte, hvilken produkt kunne vært brukt.
 
-Forsyningskildene som kartlegges for røyk og snus er:
+## Forsyningskildene som kartlegges for røyk og snus er:
 * I Norge til vanlig utsalgspris fra kiosk, butikk, bensinstasjon eller lignende
 * Fra taxfree utsalg i Norge eller taxfree utsalg på fly/ferger som går til Norge
 * I Norge (utenom taxfree) til en pris som var betydelig billigere enn vanlig utsalgspris
@@ -24,7 +24,7 @@ Forsyningskildene som kartlegges for røyk og snus er:
 * Via internett fra norske leverandører
 * Via internett fra utenlandske leverandører
 
-Forsyningskilde som kartlegges for/ifm e-sigaretter/vape:
+## Forsyningskilde som kartlegges for/ifm e-sigaretter/vape:
 * Fra utsalgssted i Norge
 * Fra nettleverandør i Norge
 * Fra utsalgssted i Sverige eller Danmark
