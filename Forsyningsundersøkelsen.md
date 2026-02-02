@@ -37,3 +37,8 @@ De årlige røykevaneundersøkelsene fra Statistisk sentralbyrå har fra 1990 ti
 
 # Gjennomføring og utvalg
 Undersøkelsen gjennomføres ved at Ipsos sender undersøkelsen til medlemmer av Ipsos Webpanel i alderen 15 eller mer, både via sms, e-post og telefon. Undersøkelsen sendes ut hver uke gjennom hele året og antallet respondenter som svarer på undersøkelsen varierer. Tre til fire ganger i året sammenliknes demografiske markører ved utvalget og befolkningen. I tilfelle noen grupper er over/underrepresentert sendes det ut flere invitasjoner til de gruppene som kan kompensere for skjevfordelingen. En detaljert beskrivelse av utvalgsprosedyren ligger på Ipsos nettsider (<https://w.ipsos.no/bild/forsyningsundersokelsen.pdf>).
+
+# Analyser
+* Deskriptiv statistikk
+* Statistikken er vektet for...
+* Små tall prikkes etter følgende prosedyre...
