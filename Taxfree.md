@@ -16,13 +16,22 @@ Omsetningstall fås fra Airport Retail Norge (ARN) og Travel Retail Norge (TRN).
 
 Omsetningstall leveres, der mulig, etter om salget gjelder ved ankomst eller avgang. For noen butikker på noen flyplasser er det ikke mulig å skille dette. For disse butikkene/flyplassene, estimeres kjøpet som tas inn i landet ved bruk av passasjertall fra SSB (se mer under). 
 
-## Flyplasser:
+## Flyplasser
 Følgende ut- og innfartssteder får vi tall fra fra ARN og TRN, per 2025:
 * Bergen (TRN)
 * Oslo (TRN)
 * Stavanger (TRN)
 * Trondheim (TRN)
-* 
+* Torp (ARN)
+* Haugesund (ARN)
+* Bodø (ARN)
+* Evenes (ARN)
+* Kristiansand (ARN)
+* Molde (ARN)
+* Tromsø (ARN)
+* Ålesund (ARN)
+* Kristiansund (ARN)
+
 
 
 
