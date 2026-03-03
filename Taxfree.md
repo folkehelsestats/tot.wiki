@@ -2,15 +2,17 @@ Denne siden beskriver beregning av salg av tobakk fra Taxfree.
 
 # Kvoteendringer
 Vær oppmerksom på kvote-endringer som kan påvirke omsetning i Taxfree-handelen, som f.eks.:
+* Kvote for personer som bor i Norge på tobakk ble halvert fra 1. januar 2023. Det vil tilsvare en endring fra 200 sigaretter eller 250 gram tobakksvarer til maks 100 sigaretter eller 125 g tobakksvarer. Se artikkel: [Regjeringen vil halvere tobakkskvoten – men reglene gjelder ikke for alle – E24](https://e24.no/naeringsliv/i/dwnQeB/regjeringen-vil-halvere-tobakkskvoten-men-reglene-gjelder-ikke-for-alle). Denne endringen har gjort at pakningene på kartonger har endret seg fra 200 til 100 (i stor grad). Tilsvarende for snus-ruller vil sannsynligvis også ha skjedd. I overgangsperioden fra 1. jan 2023 til 1. juli 2023 ble det tillatt å selge enkeltpakninger med 20 røyk før pakningene ble endret. På ARN og TRNs nettsider ser man at man nå skiller mellom avgang- og ankomstsalgspakker. Dette vil gjøre data fra leverandører uklart mtp enhet.
 * Den 1. januar 2022 endres kvoten for hva du kan ta med til Norge uten å fortolle. Muligheten til å bytte tobakkskvoten med 1,5 liter vin eller øl ekstra blir borte fra 2022. [Endringer i alkohol- og tobakkskvoten fra 1. januar 2022 | Tolletaten](https://kommunikasjon.ntb.no/pressemelding/17923333/endringer-i-alkohol--og-tobakkskvoten-fra-1-januar-2022?publisherId=17847994). "Byttekvoten" ble innført 1. juli 2014. [Endring av avgiftsfrie kvotar ved privat innførsel av alkohol og tobakk](https://www.regjeringen.no/no/dokumenter/Prop-94-LS-2013-2014/id759716/?ch=6) Byttekvoten gjorde at man kunn bytte hele tobakkskvoten med maksimalt 1,5 liter vin eller øl. 
 
 
 # Datakilder
 ## Omsetningstall
 Omsetningstall fås fra Airport Retail Norge (ARN) og Travel Retail Norge (TRN). Tallene leveres i rapporter med omsetning (i kg, liter og/eller enhet) etter spesifiserte varegrupper/kategorier. Detalj på varegruppene kan variere mellom leverandører og slås sammen for å få overordnede varegrupper på følgende nivå:
-* Brennevin
-* Vin
-* Øl
+* Sum tobakk
+* Sigaretter
+* Snus
+* Løs tobakk
 
 Omsetningstall leveres, der mulig, etter om salget gjelder ved ankomst eller avgang. For noen butikker på noen flyplasser er det ikke mulig å skille dette. For disse butikkene/flyplassene, estimeres kjøpet som tas inn i landet ved bruk av passasjertall fra SSB (se mer under). 
 
