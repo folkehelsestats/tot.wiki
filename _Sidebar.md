@@ -1,0 +1,18 @@
+Denne siden beskriver beregning av salg av tobakk fra Taxfree. 
+
+# Kvoteendringer
+Vær oppmerksom på kvote-endringer som kan påvirke omsetning i Taxfree-handelen, som f.eks.:
+* Den 1. januar 2022 endres kvoten for hva du kan ta med til Norge uten å fortolle. Muligheten til å bytte tobakkskvoten med 1,5 liter vin eller øl ekstra blir borte fra 2022. [Endringer i alkohol- og tobakkskvoten fra 1. januar 2022 | Tolletaten](https://kommunikasjon.ntb.no/pressemelding/17923333/endringer-i-alkohol--og-tobakkskvoten-fra-1-januar-2022?publisherId=17847994). "Byttekvoten" ble innført 1. juli 2014. [Endring av avgiftsfrie kvotar ved privat innførsel av alkohol og tobakk](https://www.regjeringen.no/no/dokumenter/Prop-94-LS-2013-2014/id759716/?ch=6) Byttekvoten gjorde at man kunn bytte hele tobakkskvoten med maksimalt 1,5 liter vin eller øl. 
+
+
+# Datakilder
+## Omsetningstall
+Omsetningstall fås fra Airport Retail Norge (ARN) og Travel Retail Norge (TRN). Tallene leveres i rapporter med omsetning (i kg, liter og/eller enhet) etter spesifiserte varegrupper/kategorier. Detalj på varegruppene kan variere mellom leverandører og slås sammen for å få overordnede varegrupper på følgende nivå:
+* Brennevin
+* Vin
+* Øl
+
+Omsetningstall leveres, der mulig, etter om salget gjelder ved ankomst eller avgang. For noen butikker på noen flyplasser er det ikke mulig å skille dette. For disse butikkene/flyplassene, estimeres kjøpet som tas inn i landet ved bruk av passasjertall fra SSB (se mer under). 
+
+## Flypassasjerer
+For å estimere omsetning som tas med inn i Norge fra butikker på flyplasser hvor det ikke skilles mellom butikker for ankomst og avgang, estimeres dette ved bruk av passasjertall fra de ulike flyplassene med omsetning. Dette hentes fra ssb.no (https://www.ssb.no/statbank/table/08507/). Det benyttes tall for passasjerer om bord ved ankomst (fra rutefly/regelbunden trafikk og charter/passasjerflygning i ikke-regelbunden trafikk), og tilsvarende for avgang, bytte (transfer) og transitt. 
