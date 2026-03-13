@@ -31,6 +31,7 @@ Følgende ut- og innfartssteder får vi tall fra fra ARN og TRN, per 2025:
 * Tromsø (ARN)
 * Ålesund (ARN)
 * Kristiansund (ARN)
+* Rygge (lagt ned i 2017)
 
 
 
