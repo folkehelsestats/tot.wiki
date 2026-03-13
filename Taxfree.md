@@ -33,6 +33,7 @@ Følgende ut- og innfartssteder får vi tall fra fra ARN og TRN, per 2025:
 * Kristiansund (ARN)
 * Rygge (lagt ned i 2017)
 
+Fra tidligere leveranser er også Fagernes og Lakselv flyplass med.
 
 
 
